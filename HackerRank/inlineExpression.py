@@ -1,0 +1,1 @@
+[f'Yes{i}' if i%2==0 else  if  f'No{i}'  for i in range(1,11)]
